@@ -96,6 +96,14 @@ Luego, arriba a la derecha del notebook haz clic en **Select Kernel** → **Pyth
   ```bash
   pip list
   ```
+* **¿Qué versión de Python elegir? / 어떤 파이썬 버전을 선택할까?**
+
+Python 3.11: Recomendado para proyectos con IA, OpenCV, PyTorch o Audio/Voice Cloning (máxima compatibilidad) / AI·비전·음성 모델 프로젝트에 가장 안전함.
+
+Python 3.12: Recomendado para Web y Datos (FastAPI, Streamlit, Pandas, ML clásico) / 웹 개발 및 일반 데이터 분석에 적합.
+
+Evitar versiones recién salidas (3.13+): Pueden dar errores de instalación con librerías de ciencia de datos / 최신 버전은 데이터·AI 라이브러리 호환성 오류가 날 수 있음.
+
 * **Reiniciar un `venv` dañado / 가상환경이 꼬였을 때 초기화:**  
   No intentes arreglarlo; simplemente borra la carpeta `venv` y créala de nuevo con `Ctrl + Shift + P` → `Python: Create Environment...`.
 * **Detener un servidor bloqueado en la terminal / 실행 중인 서버 강제 종료:**  
